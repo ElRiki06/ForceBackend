@@ -57,6 +57,7 @@ Thumbs.db
 !/docs/CUSTOMER_CANCELLATION_DEPLOYMENT.md
 !/docs/CUSTOMER_CHECKOUT_DEPLOYMENT.md
 !/docs/FIRST_RUNTIME_PREPARATION.md
+!/docs/ORDER_STATE_SECURITY.md
 /.npmrc
 /.netrc
 /.git-credentials
@@ -70,4 +71,23 @@ Thumbs.db
 *.trace
 *.pid
 *.log.*
+
+# Local QA and agent context stay on disk, outside the application repository.
+/tests/
+/e2e/
+**/__tests__/
+**/__mocks__/
+**/*.test.*
+**/*.spec.*
+/phpunit.xml
+/phpunit.xml.dist
+**/AGENTS*.md
+**/CLAUDE*.md
+**/MEMORY.md
+**/SKILL.md
+**/*CONTEXT*.md
+**/*REPORT*.md
+**/*PLAN*.md
+**/PENDIENTES*.md
+/.agents/
 
