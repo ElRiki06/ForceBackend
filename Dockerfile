@@ -23,12 +23,11 @@ COPY app/ app/
 COPY bootstrap/ bootstrap/
 COPY config/ config/
 COPY public/ public/
-COPY resources/ resources/
 COPY routes/ routes/
 COPY artisan ./artisan
 COPY scripts/verify-runtime.php scripts/verify-runtime.php
 RUN composer dump-autoload --no-dev --optimize --no-scripts \
-    && mkdir -p storage/framework/cache/data storage/framework/sessions storage/framework/views storage/logs bootstrap/cache
+    && mkdir -p resources/views storage/framework/cache/data storage/framework/sessions storage/framework/views storage/logs bootstrap/cache
 
 FROM runtime AS production
 COPY --from=dependencies --chown=www-data:www-data /var/www/html /var/www/html
