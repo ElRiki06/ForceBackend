@@ -1,0 +1,26 @@
+# Allowlist the application sources required by the runtime. Never send .env,
+# vendor, .runtime, dumps, tests, preparation scripts, credentials or logs.
+**
+!composer.json
+!composer.lock
+!artisan
+!app/
+!app/**
+!bootstrap/
+!bootstrap/**
+bootstrap/cache/*.php
+!config/
+!config/**
+!public/
+!public/index.php
+!public/.htaccess
+!resources/
+!resources/**
+!routes/
+!routes/**
+!docker/
+!docker/**
+!scripts/
+!scripts/verify-runtime.php
+!Dockerfile
+!.dockerignore
